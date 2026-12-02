@@ -1,0 +1,59 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "6533afb571ce97d3b632",
+  "position": {
+    "x": 20,
+    "y": 10,
+    "z": 1,
+    "height": 120,
+    "width": 310,
+    "tabOrder": 1
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Traffic"
+                    }
+                  },
+                  "Property": "Total Hours Analysed"
+                }
+              },
+              "queryRef": "Traffic.Total Hours Analysed",
+              "nativeQueryRef": "Total Hours Analysed"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Total Hours Analysed'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

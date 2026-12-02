@@ -1,0 +1,59 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "37d0034a09cdafcf0d83",
+  "position": {
+    "x": 470,
+    "y": 20,
+    "z": 1,
+    "height": 140,
+    "width": 420,
+    "tabOrder": 1
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Traffic"
+                    }
+                  },
+                  "Property": "Lowest Weather Mean"
+                }
+              },
+              "queryRef": "Traffic.Lowest Weather Mean",
+              "nativeQueryRef": "Lowest Weather Mean"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Lowest Weather Mean'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

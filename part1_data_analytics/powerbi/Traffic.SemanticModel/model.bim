@@ -1,0 +1,212 @@
+{
+  "name": "Traffic",
+  "compatibilityLevel": 1600,
+  "model": {
+    "culture": "en-US",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "expressions": [
+      {
+        "name": "SourceFolder",
+        "kind": "m",
+        "expression": "\"C:/Users/sujat/Nus/Week Capstone/Capstone project\" meta [IsParameterQuery=true, Type=\"Text\", IsParameterQueryRequired=true]"
+      },
+      {
+        "name": "RawTraffic",
+        "kind": "m",
+        "expression": [
+          "let",
+          " Source = Csv.Document(File.Contents(SourceFolder & \"/Metro_Interstate_Traffic_Volume.csv\"),[Delimiter=\",\",Columns=9,Encoding=65001,QuoteStyle=QuoteStyle.Csv]),",
+          " Headers = Table.PromoteHeaders(Source,[PromoteAllScalars=true])",
+          "in Headers"
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "name": "Traffic",
+        "columns": [
+          {
+            "name": "date_time",
+            "dataType": "dateTime",
+            "sourceColumn": "date_time",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "traffic_volume",
+            "dataType": "int64",
+            "sourceColumn": "traffic_volume",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "temp",
+            "dataType": "double",
+            "sourceColumn": "temp",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "rain_1h",
+            "dataType": "double",
+            "sourceColumn": "rain_1h",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "snow_1h",
+            "dataType": "double",
+            "sourceColumn": "snow_1h",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "clouds_all",
+            "dataType": "int64",
+            "sourceColumn": "clouds_all",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "weather_main",
+            "dataType": "string",
+            "sourceColumn": "weather_main",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Date",
+            "dataType": "dateTime",
+            "sourceColumn": "Date",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Year",
+            "dataType": "int64",
+            "sourceColumn": "Year",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Hour",
+            "dataType": "int64",
+            "sourceColumn": "Hour",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Temperature Celsius",
+            "dataType": "double",
+            "sourceColumn": "Temperature Celsius",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Traffic Category",
+            "dataType": "string",
+            "sourceColumn": "Traffic Category",
+            "summarizeBy": "none"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Total Hours Analysed",
+            "expression": "COUNTROWS(Traffic)",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Average Traffic",
+            "expression": "AVERAGE(Traffic[traffic_volume])",
+            "formatString": "#,0.00"
+          },
+          {
+            "name": "Average Temperature",
+            "expression": "AVERAGE(Traffic[Temperature Celsius])",
+            "formatString": "#,0.00"
+          },
+          {
+            "name": "Highest Weather Mean",
+            "expression": "MAXX(ALLSELECTED(Traffic[weather_main]),CALCULATE([Average Traffic]))",
+            "formatString": "#,0.00"
+          },
+          {
+            "name": "Lowest Weather Mean",
+            "expression": "MINX(ALLSELECTED(Traffic[weather_main]),CALCULATE([Average Traffic]))",
+            "formatString": "#,0.00"
+          },
+          {
+            "name": "Weather Difference",
+            "expression": "[Highest Weather Mean]-[Lowest Weather Mean]",
+            "formatString": "#,0.00"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Traffic",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                " Source = RawTraffic,",
+                " Types = Table.TransformColumnTypes(Source,{{\"holiday\",type text},{\"temp\",type number},{\"rain_1h\",type number},{\"snow_1h\",type number},{\"clouds_all\",Int64.Type},{\"weather_main\",type text},{\"weather_description\",type text},{\"date_time\",type datetime},{\"traffic_volume\",Int64.Type}},\"en-US\"),",
+                " Standardised = Table.TransformColumns(Types,{{\"weather_description\",each Text.Lower(Text.Trim(_)),type text},{\"weather_main\",each Text.Proper(Text.Trim(_)),type text}}),",
+                " Deduplicated = Table.Distinct(Standardised),",
+                " Month = Table.AddColumn(Deduplicated,\"Month\",each Date.Month(DateTime.Date([date_time])),Int64.Type),",
+                " Temperature = Table.AddColumn(Month,\"ValidTemp\",each if [temp]>=180 and [temp]<=330 then [temp] else null,type number),",
+                " Rainfall = Table.AddColumn(Temperature,\"ValidRain\",each if [rain_1h]>=0 and [rain_1h]<=9000 then [rain_1h] else null,type number),",
+                " MonthMedians = Table.Group(Rainfall,{\"Month\"},{{\"TempMedian\",each List.Median(List.RemoveNulls([ValidTemp])),type number},{\"RainMedian\",each List.Median(List.RemoveNulls([ValidRain])),type number}}),",
+                " Merge = Table.NestedJoin(Rainfall,{\"Month\"},MonthMedians,{\"Month\"},\"Medians\",JoinKind.LeftOuter),",
+                " Expand = Table.ExpandTableColumn(Merge,\"Medians\",{\"TempMedian\",\"RainMedian\"}),",
+                " FixedTemp = Table.AddColumn(Expand,\"CleanTemp\",each if [ValidTemp]=null then [TempMedian] else [ValidTemp],type number),",
+                " FixedRain = Table.AddColumn(FixedTemp,\"CleanRain\",each if [ValidRain]=null then [RainMedian] else [ValidRain],type number),",
+                " Ranking = {\"Squall\",\"Thunderstorm\",\"Snow\",\"Fog\",\"Smoke\",\"Haze\",\"Mist\",\"Rain\",\"Drizzle\",\"Clouds\",\"Clear\",\"Unknown\"},",
+                " Rank = Table.AddColumn(FixedRain,\"WeatherRank\",each let p=List.PositionOf(Ranking,[weather_main]) in if p<0 then 99 else p,Int64.Type),",
+                " Hourly = Table.Group(Rank,{\"date_time\"},{{\"traffic_volume\",each if List.Count(List.Distinct([traffic_volume]))=1 then List.First([traffic_volume]) else error \"Conflicting hourly traffic values\",Int64.Type},",
+                " {\"temp\",each List.Median([CleanTemp]),type number},{\"rain_1h\",each List.Max([CleanRain]),type number},{\"snow_1h\",each List.Max([snow_1h]),type number},{\"clouds_all\",each List.Max([clouds_all]),Int64.Type},",
+                " {\"weather_main\",each Table.First(Table.Sort(_,{ {\"WeatherRank\",Order.Ascending},{\"weather_description\",Order.Ascending}}))[weather_main],type text}}),",
+                " Date = Table.AddColumn(Hourly,\"Date\",each DateTime.Date([date_time]),type date),",
+                " Year = Table.AddColumn(Date,\"Year\",each Date.Year([Date]),Int64.Type),",
+                " Hour = Table.AddColumn(Year,\"Hour\",each Time.Hour(DateTime.Time([date_time])),Int64.Type),",
+                " Celsius = Table.AddColumn(Hour,\"Temperature Celsius\",each [temp]-273.15,type number),",
+                " Category = Table.AddColumn(Celsius,\"Traffic Category\",each if [traffic_volume]<4500 then \"Low\" else if [traffic_volume]<=5500 then \"Medium\" else \"High\",type text)",
+                "in Category"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Data Quality",
+        "columns": [
+          {
+            "name": "Column",
+            "dataType": "string",
+            "sourceColumn": "Column"
+          },
+          {
+            "name": "Missing",
+            "dataType": "int64",
+            "sourceColumn": "Missing"
+          },
+          {
+            "name": "RawRows",
+            "dataType": "int64",
+            "sourceColumn": "RawRows"
+          },
+          {
+            "name": "RawColumns",
+            "dataType": "int64",
+            "sourceColumn": "RawColumns"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Data Quality",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                " Source=RawTraffic,",
+                " Names=Table.ColumnNames(Source),",
+                " Missing=Table.FromRecords(List.Transform(Names,(n)=>[Column=n,Missing=List.Count(List.Select(Table.Column(Source,n),(v)=>v=null or Text.Trim(Text.From(v))=\"\")),RawRows=Table.RowCount(Source),RawColumns=Table.ColumnCount(Source)]))",
+                "in Missing"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

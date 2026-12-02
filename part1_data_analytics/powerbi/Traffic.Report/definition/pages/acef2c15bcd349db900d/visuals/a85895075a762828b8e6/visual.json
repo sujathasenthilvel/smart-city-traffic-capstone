@@ -1,0 +1,59 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "a85895075a762828b8e6",
+  "position": {
+    "x": 20,
+    "y": 20,
+    "z": 1,
+    "height": 140,
+    "width": 420,
+    "tabOrder": 1
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Traffic"
+                    }
+                  },
+                  "Property": "Highest Weather Mean"
+                }
+              },
+              "queryRef": "Traffic.Highest Weather Mean",
+              "nativeQueryRef": "Highest Weather Mean"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Highest Weather Mean'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

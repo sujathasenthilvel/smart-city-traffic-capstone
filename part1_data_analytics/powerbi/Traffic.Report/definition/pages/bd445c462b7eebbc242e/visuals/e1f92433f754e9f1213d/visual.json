@@ -1,0 +1,105 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "e1f92433f754e9f1213d",
+  "position": {
+    "x": 640,
+    "y": 570,
+    "z": 1,
+    "height": 300,
+    "width": 780,
+    "tabOrder": 1
+  },
+  "visual": {
+    "visualType": "scatterChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Traffic"
+                    }
+                  },
+                  "Property": "date_time"
+                }
+              },
+              "queryRef": "Traffic.date_time",
+              "nativeQueryRef": "date_time"
+            }
+          ]
+        },
+        "X": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Traffic"
+                        }
+                      },
+                      "Property": "Temperature Celsius"
+                    }
+                  },
+                  "Function": 1
+                }
+              },
+              "queryRef": "Avg(Traffic.Temperature Celsius)",
+              "nativeQueryRef": "Temperature Celsius"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Traffic"
+                        }
+                      },
+                      "Property": "traffic_volume"
+                    }
+                  },
+                  "Function": 1
+                }
+              },
+              "queryRef": "Avg(Traffic.traffic_volume)",
+              "nativeQueryRef": "traffic_volume"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Temperature and traffic by observed hour'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
