@@ -25,3 +25,7 @@ Run `python part1_data_analytics/analyse.py` after the pipeline. It imports the 
 ## Modelling and simulation
 
 Run `python capstone_part3/train.py` to fit all models and record MLflow runs; then run `python capstone_part3/simulate.py` and `python capstone_part3/smoke_server.py`. The selected models, held-out comparisons, clusters, rules, SHAP, recommendations and monitoring evidence are in capstone_part3. See its README for API, recommendation and portable tracking commands. The two-hidden-layer network is the permitted demand-network option; SHAP explains the comparable forest, with its scope stated explicitly.
+
+## Reports and evidence
+
+Run `python reports/build_reports.py` after training and simulation to regenerate the final PDFs from current result tables. Part 1 and Part 2 each contain two pages; the final methodology/findings report contains three pages and the fairness report two. All PDF pages were rendered and visually inspected. Reports retain scope and uncertainty; no real accident or emissions claims are made.
