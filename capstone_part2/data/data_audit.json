@@ -1,0 +1,60 @@
+{
+  "raw_rows": 48204,
+  "missing_before": {
+    "holiday": 0,
+    "temp": 0,
+    "rain_1h": 0,
+    "snow_1h": 0,
+    "clouds_all": 0,
+    "weather_main": 0,
+    "weather_description": 0,
+    "date_time": 0,
+    "traffic_volume": 0
+  },
+  "changes": {
+    "holiday_standardised": 0,
+    "weather_main_standardised": 0,
+    "weather_description_standardised": 1730,
+    "invalid_dates_dropped": 0,
+    "exact_duplicates_removed": 17,
+    "temp_imputed": 10,
+    "rain_1h_imputed": 1,
+    "snow_1h_imputed": 0,
+    "clouds_all_imputed": 0,
+    "invalid_target_dropped": 0
+  },
+  "clean_observation_rows": 48187,
+  "hourly_rows": 40575,
+  "source_sha256": "749c90d720360a4215bb15345526073c079ba4cc95e3fa558796d083f85fce9e",
+  "feature_metadata": {
+    "scope": "Full hourly data, descriptive use only; refit on training for ML",
+    "quartiles": [
+      1248.5,
+      3427.0,
+      4952.0
+    ],
+    "scaling": {
+      "temp": {
+        "mean": 281.38159303758476,
+        "std": 13.094085540945542
+      },
+      "clouds_all": {
+        "mean": 44.21399876771411,
+        "std": 38.68641288842571
+      }
+    },
+    "severe_weather": [
+      "Snow",
+      "Squall",
+      "Thunderstorm"
+    ],
+    "low_visibility": [
+      "Fog",
+      "Haze",
+      "Mist",
+      "Smoke"
+    ]
+  },
+  "date_min": "2012-10-02 09:00:00",
+  "date_max": "2018-09-30 23:00:00"
+}

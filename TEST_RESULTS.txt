@@ -1,0 +1,19 @@
+test_conflicting_targets_fail (test_cleaning.CleaningTests.test_conflicting_targets_fail) ... Imputed 1 rows: temp missing/nonfinite/outside [180,330], monthly median
+Imputed 1 rows: rain_1h missing/nonfinite/outside [0,9000], monthly median
+ok
+test_exact_duplicate_removal (test_cleaning.CleaningTests.test_exact_duplicate_removal) ... Dropped 1 rows: exact duplicates
+Imputed 1 rows: temp missing/nonfinite/outside [180,330], monthly median
+Imputed 1 rows: rain_1h missing/nonfinite/outside [0,9000], monthly median
+ok
+test_hourly_counts_and_boundaries (test_cleaning.CleaningTests.test_hourly_counts_and_boundaries) ... Imputed 1 rows: temp missing/nonfinite/outside [180,330], monthly median
+Imputed 1 rows: rain_1h missing/nonfinite/outside [0,9000], monthly median
+ok
+test_monthly_sensor_repair (test_cleaning.CleaningTests.test_monthly_sensor_repair) ... Imputed 1 rows: temp missing/nonfinite/outside [180,330], monthly median
+Imputed 1 rows: rain_1h missing/nonfinite/outside [0,9000], monthly median
+ok
+test_schema_first (test_cleaning.CleaningTests.test_schema_first) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.167s
+
+OK
