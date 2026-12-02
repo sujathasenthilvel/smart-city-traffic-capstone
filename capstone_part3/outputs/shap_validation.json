@@ -1,0 +1,9 @@
+{
+  "explained_model": "random_forest_regressor",
+  "samples": 100,
+  "method": "tree_path_dependent; training tree node counts supply expectation",
+  "maximum_additivity_gap": 6.45741238258779e-11,
+  "tolerance": 1e-05,
+  "status": "PASS",
+  "scope": "Comparable demand model, not a direct explanation of the neural network."
+}

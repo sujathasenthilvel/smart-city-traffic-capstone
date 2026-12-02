@@ -1,0 +1,42 @@
+[
+  {
+    "version": "ridge-v1",
+    "task": "regression",
+    "path": "models/ridge.joblib",
+    "sha256": "55ba7bc8facb6bb6cb5d6745d92ba4849a38b990fdac64a964527afa3864a842",
+    "mlflow_run_id": "81bb7d28fa3a46b3a06b05fb900d53a7",
+    "training_seconds": 0.8830937000457197
+  },
+  {
+    "version": "random_forest_regressor-v1",
+    "task": "regression",
+    "path": "models/random_forest_regressor.joblib",
+    "sha256": "07f905814582ae5049dd230c2c40e57b84b8c74b411c3a6fcf926ccc5bf5f06a",
+    "mlflow_run_id": "9adc0a4d6aa54e77838afa0f28457537",
+    "training_seconds": 2.6808822999009863
+  },
+  {
+    "version": "logistic_regression-v1",
+    "task": "classification",
+    "path": "models/logistic_regression.joblib",
+    "sha256": "3df8f20a18731d700f6932216ed26e2c8152b6bab6b5f720ed4aceafb93e36bf",
+    "mlflow_run_id": "0ae31dba64b34462bdde706648678916",
+    "training_seconds": 0.1086623000446707
+  },
+  {
+    "version": "random_forest_classifier-v1",
+    "task": "classification",
+    "path": "models/random_forest_classifier.joblib",
+    "sha256": "ce3c427c0dfb72ddf137928cbe485fc812dbf7547fe171fd77383a1e86791887",
+    "mlflow_run_id": "dc512f8df9464cbbb8f78ca8bfce5f0c",
+    "training_seconds": 0.5716132000088692
+  },
+  {
+    "version": "deep_demand_network-v1",
+    "task": "deep_learning",
+    "path": "models/deep_demand_network.joblib",
+    "mlflow_run_id": "ed5a753c06b04cd3ac949786b1b23ed8",
+    "sha256": "b166e203a0573d6e9d53a3a87ca26471a2c637d792aa5cc668bcafe31fc739e4",
+    "training_seconds": 4.049727199948393
+  }
+]

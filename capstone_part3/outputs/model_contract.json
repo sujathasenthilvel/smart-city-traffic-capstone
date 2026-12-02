@@ -1,0 +1,39 @@
+{
+  "regression_model": "random_forest_regressor",
+  "classification_model": "random_forest_classifier",
+  "training_quartiles": [
+    1217.5,
+    3349.0,
+    4995.0
+  ],
+  "numeric_features": [
+    "temp",
+    "rain_1h",
+    "snow_1h",
+    "clouds_all",
+    "hour_sin",
+    "hour_cos",
+    "weekday_sin",
+    "weekday_cos",
+    "is_weekend",
+    "is_holiday"
+  ],
+  "categorical_features": [
+    "weather_main"
+  ],
+  "train_rows": 17491,
+  "validation_rows": 7838,
+  "test_rows": 15246,
+  "prediction_scope": "Historical same-hour demand estimation using observed weather; not a weather forecast or validated accident risk.",
+  "severe_weather": [
+    "Snow",
+    "Squall",
+    "Thunderstorm"
+  ],
+  "low_visibility": [
+    "Fog",
+    "Haze",
+    "Mist",
+    "Smoke"
+  ]
+}

@@ -1,0 +1,14 @@
+2026-12-02 11:30:46,594 INFO common Chronological split train=17491 validation=7838 test=15246
+2026-12-02 11:30:46,622 INFO tracking Initialising new tracking database at C:\Users\sujat\Nus\Week Capstone\Capstone project\capstone_part3\.tracking_runtime\mlflow.db
+2026-12-02 11:30:59,541 INFO __main__ Trained and tracked ridge in 0.88s
+2026-12-02 11:31:03,792 INFO __main__ Trained and tracked random_forest_regressor in 2.68s
+2026-12-02 11:31:04,265 INFO __main__ Trained and tracked logistic_regression in 0.11s
+2026-12-02 11:31:05,807 INFO __main__ Trained and tracked random_forest_classifier in 0.57s
+2026-12-02 11:31:11,512 INFO __main__ Mined 112 rules with support >=.01 and confidence >=.2
+2026-12-02 11:31:11,594 INFO __main__ Mined 115 rules with support >=.01 and confidence >=.2
+2026-12-02 11:31:11,693 INFO common Chronological split train=17491 validation=7838 test=15246
+2026-12-02 11:31:11,861 INFO evaluate_rules Evaluated 112 training rules on 15246 held-out observations
+2026-12-02 11:31:20,514 INFO explain SHAP explanation passed additivity check; max gap 0.0000000001
+2026-12-02 11:31:24,399 INFO tracking Packaged 33 artifacts into C:\Users\sujat\Nus\Week Capstone\Capstone project\capstone_part3\tracking_artifacts.zip
+2026-12-02 11:31:24,415 INFO tracking Exported updated portable tracking snapshot and artifacts
+2026-12-02 11:31:24,415 INFO __main__ Training complete; selected by validation regression=random_forest_regressor classification=random_forest_classifier

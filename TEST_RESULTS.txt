@@ -19,11 +19,14 @@ ok
 test_three_queries (test_cli.CliTests.test_three_queries) ... Imputed 1 rows: temp missing/nonfinite/outside [180,330], monthly median
 Imputed 1 rows: rain_1h missing/nonfinite/outside [0,9000], monthly median
 ok
+test_saved_model_predicts_finite_values (test_models.ModelTests.test_saved_model_predicts_finite_values) ... ok
+test_saved_models_match_hashes (test_models.ModelTests.test_saved_models_match_hashes) ... ok
+test_shap_reconstruction (test_models.ModelTests.test_shap_reconstruction) ... ok
 test_strict_boundary_and_odds (test_probability.ProbabilityTests.test_strict_boundary_and_odds) ... ok
 test_zero_denominator (test_probability.ProbabilityTests.test_zero_denominator) ... ok
 test_chronological_target_free_training (test_split.SplitTests.test_chronological_target_free_training) ... ok
 
 ----------------------------------------------------------------------
-Ran 11 tests in 0.458s
+Ran 14 tests in 0.913s
 
 OK
