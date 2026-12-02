@@ -1,0 +1,6 @@
+2026-12-02 11:26:51,338 INFO __main__ CLI invocation arguments=['hourly']
+2026-12-02 11:26:51,338 INFO __main__ Command=hourly arguments={'command': 'hourly', 'date': None, 'threshold': 5500}
+2026-12-02 11:26:52,765 INFO __main__ CLI invocation arguments=['compare']
+2026-12-02 11:26:52,765 INFO __main__ Command=compare arguments={'command': 'compare', 'date': None, 'threshold': 5500}
+2026-12-02 11:26:53,928 INFO __main__ CLI invocation arguments=['high', '--threshold', '5500']
+2026-12-02 11:26:53,928 INFO __main__ Command=high arguments={'command': 'high', 'date': None, 'threshold': 5500}

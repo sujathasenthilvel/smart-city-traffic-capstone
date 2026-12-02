@@ -130,6 +130,7 @@ def hourly_view(observations):
 
 def run(raw_path, output):
     from feature_engineering import engineer
+    from visualizations import save_charts
     df = pd.read_csv(raw_path, keep_default_na=False)
     logger.info('Loaded %s: %s rows x %s columns', raw_path, *df.shape)
     cleaned, audit = clean(df)
@@ -145,6 +146,7 @@ def run(raw_path, output):
                   'feature_metadata': metadata, 'date_min': str(hourly.date_time.min()),
                   'date_max': str(hourly.date_time.max())})
     (output / 'data_audit.json').write_text(json.dumps(audit, indent=2), encoding='utf-8')
+    save_charts(features, output.parent / "figures")
     return audit
 
 

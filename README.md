@@ -13,3 +13,7 @@ The data describe one westbound I-94 corridor. Weather observations can repeat a
 ## Submission
 
 The final repository will contain all three parts and a completed copy of the original course template. Submit that template through Canvas after verifying its repository link. Source requirements prescribe 1-2 pages for the Part 1 and Part 2 reports. No report length is specified for Part 3.
+
+## Python workflow
+
+Run `python capstone_part2/pipeline.py` to validate, clean, engineer descriptive features and save four charts. Query the resulting hourly data with `python capstone_part2/mini_app.py hourly`, `compare`, `high --threshold 5500`, or `lookup --date "2017-01-01 12:00:00"`. Missing recorded hours are reported as absent. Invalid commands, numeric arguments and malformed dates log ERROR and exit with code 2. Run `python -m unittest discover -s tests -v` for checks.

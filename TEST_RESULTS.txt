@@ -12,8 +12,15 @@ test_monthly_sensor_repair (test_cleaning.CleaningTests.test_monthly_sensor_repa
 Imputed 1 rows: rain_1h missing/nonfinite/outside [0,9000], monthly median
 ok
 test_schema_first (test_cleaning.CleaningTests.test_schema_first) ... ok
+test_invalid_numeric_argument_logs (test_cli.CliTests.test_invalid_numeric_argument_logs) ... ok
+test_malformed_date (test_cli.CliTests.test_malformed_date) ... Imputed 1 rows: temp missing/nonfinite/outside [180,330], monthly median
+Imputed 1 rows: rain_1h missing/nonfinite/outside [0,9000], monthly median
+ok
+test_three_queries (test_cli.CliTests.test_three_queries) ... Imputed 1 rows: temp missing/nonfinite/outside [180,330], monthly median
+Imputed 1 rows: rain_1h missing/nonfinite/outside [0,9000], monthly median
+ok
 
 ----------------------------------------------------------------------
-Ran 5 tests in 0.167s
+Ran 8 tests in 0.248s
 
 OK
