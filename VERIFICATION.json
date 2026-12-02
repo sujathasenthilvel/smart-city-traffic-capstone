@@ -14,9 +14,22 @@
     "fairness": 2
   },
   "pdf_visual_inspection": "All 9 pages inspected",
-  "powerbi": "Fresh Desktop refresh, DAX/Python cross-check and two rendered pages PASS; direct current-project slicer click check pending",
+  "powerbi": "PASS: fresh Desktop refresh, DAX/Python comparison, two report pages and manual current-project slicer check",
   "api": "ASGI valid/invalid requests and real localhost HTTP PASS",
   "tracking_portability": "5 saved model downloads match hashes; 4 native model manifests resolve",
   "word_template": "Original template structure preserved; filled contents verified; layout render unavailable",
-  "submission": "Not submitted through Canvas"
+  "submission": "Not submitted through Canvas",
+  "powerbi_interaction": {
+    "status": "PASS",
+    "hour_range": [
+      8,
+      10
+    ],
+    "weather": "Clear",
+    "traffic_category": "Medium",
+    "displayed_hours": 576,
+    "displayed_average_traffic": "4.95K",
+    "displayed_celsius": 9.35,
+    "screenshot": "part1_data_analytics/powerbi/screenshots/filter-check/Traffic intelligence.png"
+  }
 }

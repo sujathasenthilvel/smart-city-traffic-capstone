@@ -26,7 +26,7 @@ This map links the supplied rubric to project evidence. It is not an award of ma
 
 ## Verification scope
 
-All 19 current tests pass in the isolated installed environment. pip check reports no broken requirements. Independently running the pipeline reproduces 40,575 feature rows within tolerance 1e-9. All nine PDF pages were visually checked. Fresh Power BI Desktop refresh, DAX/Python comparisons and two page captures passed. Direct slicer clicking on this current project awaits the user check; the semantic combined-filter query returns 576 hours. The completed original Word template has verified content and preserved XML formatting; automated Word layout rendering is unavailable.
+All 19 current tests pass in the isolated installed environment. pip check reports no broken requirements. Independently running the pipeline reproduces 40,575 feature rows within tolerance 1e-9. All nine PDF pages were visually checked. Fresh Power BI Desktop refresh, DAX/Python comparisons and two page captures passed. Direct slicer clicking on this current project is verified: Hour 8-10, Clear and Medium returns 576 hours, with displayed mean traffic 4.95K and temperature 9.35 Celsius, matching the semantic calculation. The completed original Word template has verified content and preserved XML formatting; automated Word layout rendering is unavailable.
 
 ## Submission and limitations
 
