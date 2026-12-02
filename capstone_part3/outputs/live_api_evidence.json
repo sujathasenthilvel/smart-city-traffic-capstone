@@ -1,0 +1,10 @@
+{
+  "health_status": 200,
+  "prediction_status": 200,
+  "response": {
+    "estimated_vehicles_per_hour": 1199.1227609612613,
+    "model_version": "random_forest_regressor-v1",
+    "scope": "Historical same-hour demand estimation using observed weather; not a weather forecast or validated accident risk."
+  },
+  "transport": "actual localhost HTTP, server stopped after test"
+}

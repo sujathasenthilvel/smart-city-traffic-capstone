@@ -1,3 +1,5 @@
+C:\Users\sujat\Nus\Week Capstone\.runtime\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
 test_conflicting_targets_fail (test_cleaning.CleaningTests.test_conflicting_targets_fail) ... Imputed 1 rows: temp missing/nonfinite/outside [180,330], monthly median
 Imputed 1 rows: rain_1h missing/nonfinite/outside [0,9000], monthly median
 ok
@@ -19,6 +21,17 @@ ok
 test_three_queries (test_cli.CliTests.test_three_queries) ... Imputed 1 rows: temp missing/nonfinite/outside [180,330], monthly median
 Imputed 1 rows: rain_1h missing/nonfinite/outside [0,9000], monthly median
 ok
+test_api_valid_and_invalid (test_deployment.DeploymentTests.test_api_valid_and_invalid) ... Rejected invalid prediction request: [{'type': 'greater_than_equal', 'loc': ('body', 'temp'), 'msg': 'Input should be greater than or equal to 180', 'input': 0, 'ctx': {'ge': 180.0}}]
+Invalid prediction input: time data "bad" doesn't match format "%Y-%m-%d %H:%M:%S". You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+Rejected invalid prediction request: [{'type': 'extra_forbidden', 'loc': ('body', 'unexpected'), 'msg': 'Extra inputs are not permitted', 'input': 1}]
+ok
+test_cli_limit_and_errors (test_deployment.DeploymentTests.test_cli_limit_and_errors) ... ok
+test_monitor_controls (test_deployment.DeploymentTests.test_monitor_controls) ... ok
+test_portability_evidence (test_deployment.DeploymentTests.test_portability_evidence) ... ok
+test_recommendation_support_and_raw_sensors (test_deployment.DeploymentTests.test_recommendation_support_and_raw_sensors) ... ok
 test_saved_model_predicts_finite_values (test_models.ModelTests.test_saved_model_predicts_finite_values) ... ok
 test_saved_models_match_hashes (test_models.ModelTests.test_saved_models_match_hashes) ... ok
 test_shap_reconstruction (test_models.ModelTests.test_shap_reconstruction) ... ok
@@ -27,6 +40,6 @@ test_zero_denominator (test_probability.ProbabilityTests.test_zero_denominator) 
 test_chronological_target_free_training (test_split.SplitTests.test_chronological_target_free_training) ... ok
 
 ----------------------------------------------------------------------
-Ran 14 tests in 0.913s
+Ran 19 tests in 1.938s
 
 OK

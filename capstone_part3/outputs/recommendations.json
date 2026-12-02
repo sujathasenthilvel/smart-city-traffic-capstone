@@ -1,0 +1,62 @@
+[
+  {
+    "model_version": "random_forest_regressor-v1",
+    "day_type": "Weekday",
+    "weather": null,
+    "windows": [
+      {
+        "start_hour": 19,
+        "end_hour": 20,
+        "historical_mean": 3331.1439393939395,
+        "model_mean": 3330.2894214857297,
+        "observed_hours": 528
+      },
+      {
+        "start_hour": 10,
+        "end_hour": 11,
+        "historical_mean": 4412.979127134725,
+        "model_mean": 4414.543864739879,
+        "observed_hours": 527
+      },
+      {
+        "start_hour": 18,
+        "end_hour": 19,
+        "historical_mean": 4513.681992337165,
+        "model_mean": 4523.837520794319,
+        "observed_hours": 522
+      }
+    ],
+    "recommendation": "For a weekday journey, consider 19:00-20:00 within your requested hours. Historical mean is 3,331 vehicles/hour across 528 matching observations; model estimate 3,330.",
+    "limits": "Historical single-corridor timing advice, not route optimisation, live travel time, or safety advice."
+  },
+  {
+    "model_version": "random_forest_regressor-v1",
+    "day_type": "Weekend",
+    "weather": null,
+    "windows": [
+      {
+        "start_hour": 7,
+        "end_hour": 8,
+        "historical_mean": 1541.395238095238,
+        "model_mean": 1539.3616944122948,
+        "observed_hours": 210
+      },
+      {
+        "start_hour": 8,
+        "end_hour": 9,
+        "historical_mean": 2271.8009478672984,
+        "model_mean": 2268.53299636764,
+        "observed_hours": 211
+      },
+      {
+        "start_hour": 9,
+        "end_hour": 10,
+        "historical_mean": 3061.720812182741,
+        "model_mean": 3061.258658173538,
+        "observed_hours": 197
+      }
+    ],
+    "recommendation": "For a weekend journey, consider 07:00-08:00 within your requested hours. Historical mean is 1,541 vehicles/hour across 210 matching observations; model estimate 1,539.",
+    "limits": "Historical single-corridor timing advice, not route optimisation, live travel time, or safety advice."
+  }
+]

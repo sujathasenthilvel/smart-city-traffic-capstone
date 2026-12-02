@@ -1,0 +1,15 @@
+2026-12-02 11:34:08,010 INFO common Chronological split train=17491 validation=7838 test=15246
+2026-12-02 11:34:08,445 INFO __main__ Monitoring normal_control=PASS
+2026-12-02 11:34:08,445 WARNING __main__ Monitoring synthetically_shifted_control=ALERT
+2026-12-02 11:34:08,445 INFO __main__ Monitoring historical_holdout=PASS
+2026-12-02 11:34:09,088 INFO httpx HTTP Request: GET http://testserver/health "HTTP/1.1 200 OK"
+2026-12-02 11:34:09,165 INFO api Prediction served model=random_forest_regressor datetime=2017-01-01 00:00:00
+2026-12-02 11:34:09,165 INFO httpx HTTP Request: POST http://testserver/predict "HTTP/1.1 200 OK"
+2026-12-02 11:34:09,169 WARNING api Invalid prediction input: time data "bad-date" doesn't match format "%Y-%m-%d %H:%M:%S". You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+2026-12-02 11:34:09,169 INFO httpx HTTP Request: POST http://testserver/predict "HTTP/1.1 422 Unprocessable Entity"
+2026-12-02 11:34:09,178 WARNING api Rejected invalid prediction request: [{'type': 'greater_than_equal', 'loc': ('body', 'temp'), 'msg': 'Input should be greater than or equal to 180', 'input': 0, 'ctx': {'ge': 180.0}}]
+2026-12-02 11:34:09,178 INFO httpx HTTP Request: POST http://testserver/predict "HTTP/1.1 422 Unprocessable Entity"
+2026-12-02 11:34:09,185 INFO __main__ API, monitoring and recommendation simulations completed

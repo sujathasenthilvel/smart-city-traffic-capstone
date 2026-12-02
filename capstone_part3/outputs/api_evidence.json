@@ -1,0 +1,23 @@
+{
+  "health": {
+    "status": "PASS",
+    "model_version": "random_forest_regressor-v1"
+  },
+  "valid_request": {
+    "date_time": "2017-01-01 00:00:00",
+    "temp": 269.75,
+    "rain_1h": 0.0,
+    "snow_1h": 0.0,
+    "clouds_all": 75.0,
+    "weather_main": "Clouds",
+    "holiday": "None"
+  },
+  "valid_response": {
+    "estimated_vehicles_per_hour": 1199.1227609612613,
+    "model_version": "random_forest_regressor-v1",
+    "scope": "Historical same-hour demand estimation using observed weather; not a weather forecast or validated accident risk."
+  },
+  "malformed_date_status": 422,
+  "invalid_sensor_status": 422,
+  "test_mode": "FastAPI in-process ASGI TestClient, no externally hosted service"
+}

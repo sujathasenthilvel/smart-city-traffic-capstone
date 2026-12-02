@@ -1,0 +1,3 @@
+2026-12-02 11:34:16,637 INFO httpx HTTP Request: GET http://127.0.0.1:8000/health "HTTP/1.1 200 OK"
+2026-12-02 11:34:16,763 INFO httpx HTTP Request: POST http://127.0.0.1:8000/predict "HTTP/1.1 200 OK"
+2026-12-02 11:34:16,763 INFO __main__ Real localhost API smoke test PASS

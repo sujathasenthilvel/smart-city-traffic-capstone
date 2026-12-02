@@ -1,0 +1,45 @@
+{
+  "normal_control": {
+    "status": "PASS",
+    "KS_statistics": {
+      "temp": 0.0,
+      "rain_1h": 0.0,
+      "clouds_all": 0.0
+    },
+    "KS_threshold": 0.2,
+    "reference_MAE": 320.3103264063216,
+    "batch_MAE": 320.3103264063216,
+    "MAE_alert_threshold": 400.387908007902,
+    "error_alert": false,
+    "feature_alert": false
+  },
+  "synthetically_shifted_control": {
+    "status": "ALERT",
+    "KS_statistics": {
+      "temp": 0.7090000000000001,
+      "rain_1h": 0.0,
+      "clouds_all": 0.997
+    },
+    "KS_threshold": 0.2,
+    "reference_MAE": 320.3103264063216,
+    "batch_MAE": 348.53857471755435,
+    "MAE_alert_threshold": 400.387908007902,
+    "error_alert": false,
+    "feature_alert": true
+  },
+  "historical_holdout": {
+    "status": "PASS",
+    "KS_statistics": {
+      "temp": 0.066,
+      "rain_1h": 0.018000000000000016,
+      "clouds_all": 0.107
+    },
+    "KS_threshold": 0.2,
+    "reference_MAE": 320.3103264063216,
+    "batch_MAE": 267.47840782132045,
+    "MAE_alert_threshold": 400.387908007902,
+    "error_alert": false,
+    "feature_alert": false
+  },
+  "scope": "Simulated offline batches, not a running production monitor; shifted labels retained only for stress testing."
+}

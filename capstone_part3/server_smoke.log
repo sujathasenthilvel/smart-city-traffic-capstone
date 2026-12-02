@@ -1,0 +1,8 @@
+2026-12-02 11:34:15,298 INFO __main__ Serving local deployment simulation at 127.0.0.1:8000
+2026-12-02 11:34:15,898 INFO uvicorn.error Started server process [22160]
+2026-12-02 11:34:15,900 INFO uvicorn.error Waiting for application startup.
+2026-12-02 11:34:15,901 INFO uvicorn.error Application startup complete.
+2026-12-02 11:34:15,901 INFO uvicorn.error Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+2026-12-02 11:34:16,637 INFO uvicorn.access 127.0.0.1:55649 - "GET /health HTTP/1.1" 200
+2026-12-02 11:34:16,759 INFO api Prediction served model=random_forest_regressor datetime=2017-01-01 00:00:00
+2026-12-02 11:34:16,760 INFO uvicorn.access 127.0.0.1:55649 - "POST /predict HTTP/1.1" 200

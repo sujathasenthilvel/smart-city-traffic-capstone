@@ -21,3 +21,7 @@ Run `python capstone_part2/pipeline.py` to validate, clean, engineer descriptive
 ## SQL, statistics and probability
 
 Run `python part1_data_analytics/analyse.py` after the pipeline. It imports the raw and hourly tables into SQLite, executes named queries, calculates sample statistics and probabilities, and writes current findings. `outputs/annual_traffic.csv` includes partial-year coverage; `raw_annual_audit.csv` retains source-row comparisons. `INSIGHTS_REPORT_DRAFT.md` contains the detailed numerical interpretation.
+
+## Modelling and simulation
+
+Run `python capstone_part3/train.py` to fit all models and record MLflow runs; then run `python capstone_part3/simulate.py` and `python capstone_part3/smoke_server.py`. The selected models, held-out comparisons, clusters, rules, SHAP, recommendations and monitoring evidence are in capstone_part3. See its README for API, recommendation and portable tracking commands. The two-hidden-layer network is the permitted demand-network option; SHAP explains the comparable forest, with its scope stated explicitly.
