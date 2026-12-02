@@ -19,8 +19,10 @@ ok
 test_three_queries (test_cli.CliTests.test_three_queries) ... Imputed 1 rows: temp missing/nonfinite/outside [180,330], monthly median
 Imputed 1 rows: rain_1h missing/nonfinite/outside [0,9000], monthly median
 ok
+test_strict_boundary_and_odds (test_probability.ProbabilityTests.test_strict_boundary_and_odds) ... ok
+test_zero_denominator (test_probability.ProbabilityTests.test_zero_denominator) ... ok
 
 ----------------------------------------------------------------------
-Ran 8 tests in 0.248s
+Ran 10 tests in 0.288s
 
 OK

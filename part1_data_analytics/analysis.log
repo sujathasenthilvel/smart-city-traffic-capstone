@@ -1,0 +1,8 @@
+2026-12-02 11:28:02,090 INFO __main__ Verified SQLite import: raw=48204 hourly=40575
+2026-12-02 11:28:02,149 INFO __main__ Saved SQL result annual_traffic
+2026-12-02 11:28:02,172 INFO __main__ Saved SQL result holiday_temperature
+2026-12-02 11:28:02,249 INFO __main__ Saved SQL result raw_annual_audit
+2026-12-02 11:28:02,269 INFO __main__ Saved SQL result weather_traffic
+2026-12-02 11:28:02,313 INFO __main__ Saved SQL result daily_traffic
+2026-12-02 11:28:02,340 INFO __main__ Saved SQL result hourly_2017
+2026-12-02 11:28:02,376 INFO __main__ Saved statistics, probabilities and insights report draft

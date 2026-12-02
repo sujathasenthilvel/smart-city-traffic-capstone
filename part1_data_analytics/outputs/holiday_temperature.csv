@@ -1,0 +1,7 @@
+year,holiday,observed_hours,mean_kelvin,min_kelvin,max_kelvin,mean_traffic,data_status
+2015,New Years Day,,,,,,no observations
+2015,Labor Day,24.0,295.32,291.85,299.6,2430.29,observed
+2016,New Years Day,18.0,267.09,263.99,271.98,1832.0,observed
+2016,Labor Day,24.0,295.01,291.88,297.99,2151.54,observed
+2017,New Years Day,24.0,271.85,270.42,273.02,2091.08,observed
+2017,Labor Day,24.0,291.29,284.93,296.22,2395.17,observed

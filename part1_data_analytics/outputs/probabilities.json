@@ -1,0 +1,21 @@
+{
+  "unit": "One cleaned observed hour; selected weather label per DECISIONS.md",
+  "n": 40575,
+  "congested_hours": 6107,
+  "clear_hours": 13364,
+  "P_congestion": 0.1505113986444855,
+  "P_clear": 0.3293653727664818,
+  "P_congestion_and_clear": 0.04342575477510782,
+  "P_clear_given_congestion": 0.2885213689209104,
+  "P_hot_given_congestion": 0.2782053381365646,
+  "independence_product": 0.04957324292014552,
+  "independence_difference": -0.006147488145037697,
+  "independence_note": "Descriptive empirical comparison, not a hypothesis test.",
+  "odds_table": {
+    "clear_congested": 1762,
+    "clear_not_congested": 11602,
+    "cloudy_congested": 2586,
+    "cloudy_not_congested": 12537
+  },
+  "odds_ratio_clear_vs_cloudy": 0.7362717684885917
+}

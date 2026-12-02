@@ -17,3 +17,7 @@ The final repository will contain all three parts and a completed copy of the or
 ## Python workflow
 
 Run `python capstone_part2/pipeline.py` to validate, clean, engineer descriptive features and save four charts. Query the resulting hourly data with `python capstone_part2/mini_app.py hourly`, `compare`, `high --threshold 5500`, or `lookup --date "2017-01-01 12:00:00"`. Missing recorded hours are reported as absent. Invalid commands, numeric arguments and malformed dates log ERROR and exit with code 2. Run `python -m unittest discover -s tests -v` for checks.
+
+## SQL, statistics and probability
+
+Run `python part1_data_analytics/analyse.py` after the pipeline. It imports the raw and hourly tables into SQLite, executes named queries, calculates sample statistics and probabilities, and writes current findings. `outputs/annual_traffic.csv` includes partial-year coverage; `raw_annual_audit.csv` retains source-row comparisons. `INSIGHTS_REPORT_DRAFT.md` contains the detailed numerical interpretation.

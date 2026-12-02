@@ -1,0 +1,11 @@
+{
+  "n": 40575,
+  "mean": 3290.650474430068,
+  "median": 3427.0,
+  "std_sample_ddof1": 1984.7729092722152,
+  "variance_sample_ddof1": 3939323.501380893,
+  "minimum": 0,
+  "maximum": 7280,
+  "range": 7280,
+  "pearson_temp_traffic": 0.13945517639012392
+}
