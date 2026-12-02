@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.pdf binary
+*.docx binary
+*.png binary
+*.sqlite binary
+*.db binary
+*.joblib binary
+*.zip binary
+Metro_Interstate_Traffic_Volume.csv binary

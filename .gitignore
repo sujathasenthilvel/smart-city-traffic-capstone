@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+mlruns/
+.tracking_runtime/
+.verification/
+reports/rendered/
+capstone_part2/*.docx
+capstone_part3/*.docx
+part1_data_analytics/*.docx
