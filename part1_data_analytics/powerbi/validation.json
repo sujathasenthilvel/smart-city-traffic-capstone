@@ -2,5 +2,8 @@
   "report_author_cli": "PASS",
   "errors": 0,
   "warnings": 0,
-  "engine_refresh": "Pending current project Desktop verification"
+  "engine_refresh": "PASS",
+  "actual_pages_rendered": 2,
+  "python_dax_cross_check": "PASS",
+  "direct_slicer_click_check": "Pending user check on current project"
 }

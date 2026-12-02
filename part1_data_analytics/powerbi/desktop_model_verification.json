@@ -1,0 +1,228 @@
+{
+  "status": "PASS",
+  "engine": "Installed Power BI Desktop local Analysis Services",
+  "queries": {
+    "kpis": [
+      {
+        "[Hours]": 40575,
+        "[AverageTraffic]": 3290.650474430068,
+        "[AverageCelsius]": 8.231593037584721,
+        "[RawRows]": 48204,
+        "[RawColumns]": 9
+      }
+    ],
+    "weather": [
+      {
+        "Traffic[weather_main]": "Clouds",
+        "[Hours]": 15123,
+        "[AverageTraffic]": 3616.7097798055943
+      },
+      {
+        "Traffic[weather_main]": "Clear",
+        "[Hours]": 13364,
+        "[AverageTraffic]": 3055.164995510326
+      },
+      {
+        "Traffic[weather_main]": "Rain",
+        "[Hours]": 3188,
+        "[AverageTraffic]": 3417.0407779171896
+      },
+      {
+        "Traffic[weather_main]": "Drizzle",
+        "[Hours]": 179,
+        "[AverageTraffic]": 3034.832402234637
+      },
+      {
+        "Traffic[weather_main]": "Mist",
+        "[Hours]": 3231,
+        "[AverageTraffic]": 3015.155060352832
+      },
+      {
+        "Traffic[weather_main]": "Haze",
+        "[Hours]": 949,
+        "[AverageTraffic]": 3584.354056902002
+      },
+      {
+        "Traffic[weather_main]": "Fog",
+        "[Hours]": 724,
+        "[AverageTraffic]": 2647.443370165746
+      },
+      {
+        "Traffic[weather_main]": "Thunderstorm",
+        "[Hours]": 1007,
+        "[AverageTraffic]": 3011.111221449851
+      },
+      {
+        "Traffic[weather_main]": "Snow",
+        "[Hours]": 2786,
+        "[AverageTraffic]": 3011.916367552046
+      },
+      {
+        "Traffic[weather_main]": "Squall",
+        "[Hours]": 4,
+        "[AverageTraffic]": 2061.75
+      },
+      {
+        "Traffic[weather_main]": "Smoke",
+        "[Hours]": 20,
+        "[AverageTraffic]": 3237.65
+      }
+    ],
+    "hourly2017": [
+      {
+        "Traffic[Hour]": 0,
+        "[Hours]": 364,
+        "[AverageTraffic]": 920.0934065934066
+      },
+      {
+        "Traffic[Hour]": 1,
+        "[Hours]": 365,
+        "[AverageTraffic]": 554.2109589041096
+      },
+      {
+        "Traffic[Hour]": 2,
+        "[Hours]": 359,
+        "[AverageTraffic]": 408.7103064066852
+      },
+      {
+        "Traffic[Hour]": 3,
+        "[Hours]": 363,
+        "[AverageTraffic]": 385.80716253443524
+      },
+      {
+        "Traffic[Hour]": 4,
+        "[Hours]": 362,
+        "[AverageTraffic]": 728.1270718232045
+      },
+      {
+        "Traffic[Hour]": 5,
+        "[Hours]": 362,
+        "[AverageTraffic]": 2161.779005524862
+      },
+      {
+        "Traffic[Hour]": 6,
+        "[Hours]": 362,
+        "[AverageTraffic]": 4222.2790055248615
+      },
+      {
+        "Traffic[Hour]": 7,
+        "[Hours]": 362,
+        "[AverageTraffic]": 4819.53591160221
+      },
+      {
+        "Traffic[Hour]": 8,
+        "[Hours]": 361,
+        "[AverageTraffic]": 4683.515235457064
+      },
+      {
+        "Traffic[Hour]": 9,
+        "[Hours]": 361,
+        "[AverageTraffic]": 4475.681440443213
+      },
+      {
+        "Traffic[Hour]": 10,
+        "[Hours]": 363,
+        "[AverageTraffic]": 4278.203856749311
+      },
+      {
+        "Traffic[Hour]": 11,
+        "[Hours]": 364,
+        "[AverageTraffic]": 4575.035714285715
+      },
+      {
+        "Traffic[Hour]": 12,
+        "[Hours]": 364,
+        "[AverageTraffic]": 4807.173076923077
+      },
+      {
+        "Traffic[Hour]": 13,
+        "[Hours]": 364,
+        "[AverageTraffic]": 4810.7032967032965
+      },
+      {
+        "Traffic[Hour]": 14,
+        "[Hours]": 365,
+        "[AverageTraffic]": 5001.030136986301
+      },
+      {
+        "Traffic[Hour]": 15,
+        "[Hours]": 363,
+        "[AverageTraffic]": 5333.35261707989
+      },
+      {
+        "Traffic[Hour]": 16,
+        "[Hours]": 363,
+        "[AverageTraffic]": 5834.36914600551
+      },
+      {
+        "Traffic[Hour]": 17,
+        "[Hours]": 363,
+        "[AverageTraffic]": 5484.413223140496
+      },
+      {
+        "Traffic[Hour]": 18,
+        "[Hours]": 364,
+        "[AverageTraffic]": 4416.271978021978
+      },
+      {
+        "Traffic[Hour]": 19,
+        "[Hours]": 364,
+        "[AverageTraffic]": 3421.4835164835163
+      },
+      {
+        "Traffic[Hour]": 20,
+        "[Hours]": 364,
+        "[AverageTraffic]": 2974.9505494505493
+      },
+      {
+        "Traffic[Hour]": 21,
+        "[Hours]": 364,
+        "[AverageTraffic]": 2796.565934065934
+      },
+      {
+        "Traffic[Hour]": 22,
+        "[Hours]": 364,
+        "[AverageTraffic]": 2348.5576923076924
+      },
+      {
+        "Traffic[Hour]": 23,
+        "[Hours]": 363,
+        "[AverageTraffic]": 1577.2258953168043
+      }
+    ],
+    "category_boundaries": [
+      {
+        "Traffic[traffic_volume]": 5501,
+        "Traffic[Traffic Category]": "High",
+        "[Hours]": 6
+      },
+      {
+        "Traffic[traffic_volume]": 4500,
+        "Traffic[Traffic Category]": "Medium",
+        "[Hours]": 10
+      },
+      {
+        "Traffic[traffic_volume]": 5500,
+        "Traffic[Traffic Category]": "Medium",
+        "[Hours]": 7
+      },
+      {
+        "Traffic[traffic_volume]": 4499,
+        "Traffic[Traffic Category]": "Low",
+        "[Hours]": 9
+      }
+    ],
+    "combined_filter": [
+      {
+        "[Hours]": 576,
+        "[AverageTraffic]": 4950.008680555556
+      }
+    ]
+  },
+  "visual_interaction_scope": "Semantic filter queries; does not by itself verify UI slicer clicks.",
+  "python_cross_check": {
+    "status": "PASS",
+    "scope": "Hourly count, traffic and Celsius KPIs, weather averages and combined filter",
+    "combined_filter_hours": 576
+  }
+}

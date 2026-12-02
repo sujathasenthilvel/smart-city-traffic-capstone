@@ -1,10 +1,11 @@
 param(
     [Parameter(Mandatory=$true)][int]$ModelPort,
-    [Parameter(Mandatory=$true)][string]$ModelDatabase
+    [Parameter(Mandatory=$true)][string]$ModelDatabase,
+    [string]$DesktopBin
 )
 $ErrorActionPreference='Stop'
 $taskRoot=(Resolve-Path (Join-Path $PSScriptRoot '..\..')).Path
-$taskCandidates=@((Join-Path $taskRoot '.tools\PowerBI\bin'), 'C:\Program Files\Microsoft Power BI Desktop\bin')
+$taskCandidates=@($DesktopBin,(Join-Path $taskRoot '.tools\PowerBI\bin'), 'C:\Program Files\Microsoft Power BI Desktop\bin') | Where-Object {$_}
 $taskBin=$taskCandidates | Where-Object {Test-Path (Join-Path $_ 'Microsoft.PowerBI.AdomdClient.dll')} | Select-Object -First 1
 if(-not $taskBin){throw 'Power BI Desktop client library not found.'}
 Add-Type -Path (Join-Path $taskBin 'Microsoft.PowerBI.AdomdClient.dll')
