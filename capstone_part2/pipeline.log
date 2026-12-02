@@ -38,3 +38,25 @@
 2026-12-02 11:26:48,977 INFO visualizations Saved figure C:\Users\sujat\Nus\Week Capstone\Capstone project\capstone_part2\figures\weather_traffic.png
 2026-12-02 11:26:49,614 INFO visualizations Saved figure C:\Users\sujat\Nus\Week Capstone\Capstone project\capstone_part2\figures\temperature_traffic.png
 2026-12-02 11:26:49,617 INFO __main__ Pipeline completed successfully
+2026-12-02 11:40:01,529 INFO __main__ Loaded C:\Users\sujat\Nus\Week Capstone\Capstone project\Metro_Interstate_Traffic_Volume.csv: 48204 rows x 9 columns
+2026-12-02 11:40:01,529 INFO __main__ Schema validated: all 9 expected columns present
+2026-12-02 11:40:01,693 INFO __main__ Category check holiday: no changes needed
+2026-12-02 11:40:01,735 INFO __main__ Category check weather_main: no changes needed
+2026-12-02 11:40:01,812 WARNING __main__ Modified 1730 rows: standardised weather_description
+2026-12-02 11:40:01,884 WARNING __main__ Dropped 17 rows: exact duplicates
+2026-12-02 11:40:01,907 WARNING __main__ Imputed 10 rows: temp missing/nonfinite/outside [180,330], monthly median
+2026-12-02 11:40:01,917 WARNING __main__ Imputed 1 rows: rain_1h missing/nonfinite/outside [0,9000], monthly median
+2026-12-02 11:40:01,932 INFO __main__ Validated snow_1h: no imputation needed
+2026-12-02 11:40:01,945 INFO __main__ Validated clouds_all: no imputation needed
+2026-12-02 11:40:02,037 INFO __main__ Hourly view: 48187 observations -> 40575 unique timestamps
+2026-12-02 11:40:02,037 INFO feature_engineering Feature engineering input shape=(40575, 9)
+2026-12-02 11:40:02,095 INFO feature_engineering Feature engineering output shape=(40575, 36)
+2026-12-02 11:40:02,334 INFO __main__ Saved C:\Users\sujat\Nus\Week Capstone\Capstone project\.verification\independent\data\clean_observations.csv
+2026-12-02 11:40:02,519 INFO __main__ Saved C:\Users\sujat\Nus\Week Capstone\Capstone project\.verification\independent\data\hourly_traffic.csv
+2026-12-02 11:40:03,246 INFO __main__ Saved C:\Users\sujat\Nus\Week Capstone\Capstone project\.verification\independent\data\hourly_features.csv
+2026-12-02 11:40:03,292 INFO __main__ Saved C:\Users\sujat\Nus\Week Capstone\Capstone project\.verification\independent\data\timestamp_multiplicity.csv
+2026-12-02 11:40:03,643 INFO visualizations Saved figure C:\Users\sujat\Nus\Week Capstone\Capstone project\.verification\independent\figures\hourly_demand.png
+2026-12-02 11:40:03,822 INFO visualizations Saved figure C:\Users\sujat\Nus\Week Capstone\Capstone project\.verification\independent\figures\weekday_weekend.png
+2026-12-02 11:40:04,099 INFO visualizations Saved figure C:\Users\sujat\Nus\Week Capstone\Capstone project\.verification\independent\figures\weather_traffic.png
+2026-12-02 11:40:04,772 INFO visualizations Saved figure C:\Users\sujat\Nus\Week Capstone\Capstone project\.verification\independent\figures\temperature_traffic.png
+2026-12-02 11:40:04,776 INFO __main__ Pipeline completed successfully

@@ -29,3 +29,15 @@ Run `python capstone_part3/train.py` to fit all models and record MLflow runs; t
 ## Reports and evidence
 
 Run `python reports/build_reports.py` after training and simulation to regenerate the final PDFs from current result tables. Part 1 and Part 2 each contain two pages; the final methodology/findings report contains three pages and the fairness report two. All PDF pages were rendered and visually inspected. Reports retain scope and uncertainty; no real accident or emissions claims are made.
+
+## Upload document
+
+Use `Sujatha_NUSSOC_AMLDS_Capstone Project.docx`, the completed copy of the supplied course template, for Canvas. It contains the confirmed student name, public repository URL and selected visibility. The original template is preserved unchanged. Open the completed document once to check its layout; its saved content and retained formatting structures have been verified, but an automated Word layout render is unavailable.
+
+## Power BI
+
+Open `part1_data_analytics/powerbi/Traffic.pbip` with its companion folders. After moving the project, update SourceFolder in Power Query to the new project root and Refresh. The new model refresh and Python/DAX checks passed; both report pages were captured and inspected. Detailed evidence is under powerbi/.
+
+## PowerShell launcher
+
+On Windows, after installing dependencies, `./run.ps1 pipeline` runs the pipeline. Other tasks are `analysis`, `tests`, `cli`, `train`, `simulate`, `recommend`, `api`, `reports`, `powerbi` and `tracking`. The launcher prefers the project .venv, then the active Python command. It does not require any editor-specific runtime. Examples: `./run.ps1 cli hourly` and `./run.ps1 recommend --day-type Weekday --start 7 --end 20 --limit 1`.

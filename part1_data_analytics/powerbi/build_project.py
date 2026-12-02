@@ -135,7 +135,12 @@ in Missing'''
     visual(p,'qualitytable','tableEx',{'Values':quality_projections},20,310,1360,500,'Raw CSV dimensions and missing values')
     write(definition/'pages/pages.json',{'$schema':BASE+'item/report/definition/pagesMetadata/1.1.0/schema.json',
                                       'pageOrder':page_names,'activePageName':page_names[0]})
-    logger.info('Created PBIP, semantic model, 2 report pages and 17 visuals')
+    logger.info('Created PBIP, semantic model, 2 report pages and %s visuals',len(list((report/'definition/pages').rglob('visual.json'))))
 
 
-if __name__=='__main__':build()
+if __name__=='__main__':
+    import sys
+    sys.path.insert(0,str(ROOT/'capstone_part2'))
+    from pipeline import configure_logging
+    configure_logging(HERE/'build.log')
+    build()

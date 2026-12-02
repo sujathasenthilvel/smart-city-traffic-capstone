@@ -1,0 +1,22 @@
+{
+  "tests": {
+    "count": 19,
+    "status": "PASS",
+    "independent_environment": "PASS",
+    "pip_check": "No broken requirements found"
+  },
+  "raw_sha256": "749c90d720360a4215bb15345526073c079ba4cc95e3fa558796d083f85fce9e",
+  "independent_pipeline_comparison": "PASS; 40575 feature rows, tolerance 1e-9",
+  "pdf_page_counts": {
+    "part1": 2,
+    "part2": 2,
+    "final": 3,
+    "fairness": 2
+  },
+  "pdf_visual_inspection": "All 9 pages inspected",
+  "powerbi": "Fresh Desktop refresh, DAX/Python cross-check and two rendered pages PASS; direct current-project slicer click check pending",
+  "api": "ASGI valid/invalid requests and real localhost HTTP PASS",
+  "tracking_portability": "5 saved model downloads match hashes; 4 native model manifests resolve",
+  "word_template": "Original template structure preserved; filled contents verified; layout render unavailable",
+  "submission": "Not submitted through Canvas"
+}
